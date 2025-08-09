@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delicious Bites Restaurant</title>
+<!-- Link to external CSS -->
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">Delicious Bites</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="auth-buttons" id="auth-buttons">
+    <button id="login-btn">Login</button>
+    <button id="register-btn">Register</button>
+  </div>
+  <div class="auth-buttons hidden" id="logout-container">
+    <span id="welcome-msg" style="color:white; margin-right:10px;"></span>
+    <button id="logout-btn">Logout</button>
+  </div>
+</header>
+
+<!-- Authentication forms container -->
+<div id="auth-container" class="hidden">
+  <h2 id="auth-title">Login</h2>
+  <div id="auth-message"></div>
+  <form id="auth-form">
+    <label for="username">Username:</label>
+  <input type="text" id="username" required />
+    <label for="email">Email:</label>
+    <input type="email" id="email" required />
+    <label for="password">Password:</label>
+    <input type="password" id="password" required minlength="6" />
+    <button type="submit" id="auth-submit-btn">Login</button>
+  </form>
+  <div id="auth-toggle">
+    <button id="toggle-auth">Don't have an account? Register</button>
+  </div>
+</div>
+
+<!-- Main restaurant content -->
+<section id="home" class="hero" style="background: url('images/pizza.jpeg') no-repeat center center/cover; height: 450px; color: white; display: flex; align-items: center; justify-content: center;">
+  <div style="background: rgba(0,0,0,0.5); padding: 40px; border-radius: 8px; text-align:center;">
+    <h2>Welcome to Delicious Bites</h2>
+    <p>Your taste adventure starts here.</p>
+<a href="menu.html" style="background-color:#f0c040; color:#333; padding: 12px 30px; border-radius: 30px; font-weight:bold; text-decoration:none;">Explore Our Menu</a>
+  </div>
+</section>
+
+<section id="menu" class="container" style="padding: 50px 0; text-align:center;">
+  <h2 style="color:#d9534f; font-size: 2.5rem; margin-bottom: 40px;">Famous Dishes</h2>
+  <div style="display:flex; justify-content:center; gap: 30px; flex-wrap: wrap;">
+    <!-- Veg -->
+    <div class="famous-card" style="max-width:300px; background:#fff; border-radius:10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding-bottom:20px; transition: transform 0.3s ease;">
+      <img src="images/veg-biryani.jpg" alt="Veg Biryani" style="width:100%; height:200px; object-fit:cover; border-radius:10px 10px 0 0;" />
+      <h3 style="margin:15px 0 10px; color:#d9534f;">Veg Biryani</h3>
+      <p style="padding:0 15px; color:#666;">Aromatic rice with mixed vegetables and spices.</p>
+      <span style="font-weight:700; color:#333;">₹190</span>
+    </div>
+    <!-- Non-Veg -->
+    <div class="famous-card"style="max-width:300px; background:#fff; border-radius:10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding-bottom:20px; transition: transform 0.3s ease;">
+      <img src="images/nonveg-chickenbiryani.jpg" alt="Chicken Biryani" style="width:100%; height:200px; object-fit:cover; border-radius:10px 10px 0 0;" />
+      <h3 style="margin:15px 0 10px; color:#d9534f;">Chicken Biryani</h3>
+      <p style="padding:0 15px; color:#666;">Fragrant basmati rice cooked with tender chicken and spices.</p>
+      <span style="font-weight:700; color:#333;">₹250</span>
+    </div>
+    <!-- Juice -->
+    <div class="famous-card" style="max-width:300px; background:#fff; border-radius:10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding-bottom:20px; transition: transform 0.3s ease;">
+      <img src="images/juice-mango.jpg" alt="Mango Juice" style="width:100%; height:200px; object-fit:cover; border-radius:10px 10px 0 0;" />
+      <h3 style="margin:15px 0 10px; color:#d9534f;">Mango Juice</h3>
+      <p style="padding:0 15px; color:#666;">Fresh and sweet mango juice, served chilled.</p>
+      <span style="font-weight:700; color:#333;">₹120</span>
+    </div>
+    <!-- Chat -->
+    <div class="famous-card"style="max-width:300px; background:#fff; border-radius:10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding-bottom:20px; transition: transform 0.3s ease;">
+      <img src="images/panipuri.jpg" alt="Paani Puri" style="width:100%; height:200px; object-fit:cover; border-radius:10px 10px 0 0;" />
+      <h3 style="margin:15px 0 10px; color:#d9534f;">Paani Puri</h3>
+      <p style="padding:0 15px; color:#666;">Crispy puris filled with spicy, tangy water and potatoes.</p>
+      <span style="font-weight:700; color:#333;">₹90</span>
+    </div>
+
+    <!---Dessert-->
+    <div class="famous-card"style="max-width:300px; background:#fff; border-radius:10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding-bottom:20px; transition: transform 0.3s ease;">
+      <img src="images/dessert-gulabjamun.jpg" alt="Gulab Jamun" style="width:100%; height:200px; object-fit:cover; border-radius:10px 10px 0 0;" />
+      <h3 style="margin:15px 0 10px; color:#d9534f;">Gulab Jamun</h3>
+      <p style="padding:0 15px; color:#666;">Soft milk-solid balls soaked in rose-flavored sugar syrup.</p>
+      <span style="font-weight:700; color:#333;">₹90</span>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="container" style="background: linear-gradient(90deg, #f7e9d7 60%, #fff8f0 100%); padding:50px 20px; border-radius:16px; margin: 60px auto 60px auto; max-width: 900px; box-shadow: 0 4px 24px rgba(217,83,79,0.07);">
+  <h2 style="text-align:center; margin-bottom:25px; color:#d9534f; font-size:2.2rem; letter-spacing:1px;">About Us</h2>
+  <p style="max-width:700px; margin:auto; font-size:1.15rem; color:#444; line-height:1.7;">
+    <span style="font-size:1.5rem; color:#d9534f;">&#10084;</span>
+    At <b>Delicious Bites</b>, we are passionate about serving fresh, flavorful meals crafted from the finest ingredients. Our chefs blend tradition with creativity to bring you an unforgettable dining experience. Whether you crave classic Indian dishes, global flavors, or sweet treats, our menu has something for everyone. Join us and embark on a taste adventure!
+  </p>
+</section>
+
+<footer id="contact" style="background:linear-gradient(90deg,#d9534f 80%,#f0c040 100%); color:white; text-align:center; padding:32px 0; border-radius:0 0 16px 16px; box-shadow: 0 -2px 12px rgba(217,83,79,0.07);">
+  <div style="font-size:1.2rem; margin-bottom:10px;">
+    <span style="font-weight:bold;">Contact us:</span>
+    <a href="mailto:info@deliciousbites.com" style="color:#fffbe7; text-decoration:underline;">info@deliciousbites.com</a>
+    <span style="margin:0 10px;">|</span>
+    <span>+1 234 567 890</span>
+  </div>
+  <div style="margin-bottom:10px;">
+    <span style="font-size:1.1rem;">123 Foodie Lane, Flavor Town</span>
+  </div>
+  <div style="font-size:1rem; color:#fffbe7;">&copy; 2025 Delicious Bites Restaurant</div>
+</footer>
+
+<!-- Link to external JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
